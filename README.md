@@ -6,16 +6,16 @@
 
 ## Required Submission Links
 * **GitHub Repository:** https://github.com/vistula-team-project-73888/B05-Supabase-BaaS-Presentation
-* **YouTube Recording:** []
+* **YouTube Recording:** https://youtu.be/vrlSxdYiZHI?si=z1XICvGEKLGSWHbN
 * **PowerPoint Presentation (.pptx):** https://github.com/vistula-team-project-73888/B05-Supabase-BaaS-Presentation/blob/main/B05_Supabase.pptx
 
 ## Authors & Individual Contributions
 * **Shahzodbek Ismailov** (Student ID: `73888`)
   * *Slides & Documentation:* Repository setup, architectural overview, PostgreSQL & Supabase platform setup, and security testing slides (Slides 1–4, 16–20).
-  * *Presentation Delivery:* Presented [insert minute range, e.g., 00:00–21:00].
+  * *Presentation Delivery:* Presented [00:00–21:37].
 * **Boburmirzo Iminjonov** (Student ID: `68906`)
   * *Slides & Documentation:* Database schema design, PostgREST APIs, Row-Level Security (RLS) policies, and frontend `fetch()` integration slides (Slides 5–15).
-  * *Presentation Delivery:* Presented [insert minute range, e.g., 21:00–42:00].
+  * *Presentation Delivery:* Presented [21:38–46:09].
 
 
 
